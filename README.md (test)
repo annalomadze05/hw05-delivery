@@ -1,0 +1,49 @@
+
+# HW05 - Delivery Calculator
+
+## Description
+
+This program calculates delivery costs based on order total, distance and membership status.
+
+## Delivery Rules
+
+- Delivery is free for members.
+- Delivery is free for orders of 50 GEL or more.
+- Otherwise, delivery costs 3 GEL + 0.5 GEL per kilometer.
+
+## Test Cases
+
+### Test 1 - Member
+
+- Order total: 42 GEL
+- Distance: 6 km
+- Is member: true
+
+Output:
+Your order is 42 GEL. Delivery fee is 0 GEL.
+
+### Test 2 - Large Order
+
+- Order total: 65 GEL
+- Distance: 4 km
+- Is member: false
+
+Output:
+Your order is 65 GEL. Delivery fee is 0 GEL.
+
+### Test 3 - Small Order, Long Distance
+
+- Order total: 30 GEL
+- Distance: 12 km
+- Is member: false
+
+Output:
+Your order is 30 GEL. Delivery fee is 9 GEL.
+
+## Error and Fix
+
+Error type: SyntaxError.
+
+I declared the same const variables more than once in the same file while testing different cases.
+
+I fixed this by keeping only one set of variables in delivery.js and changing their values for each test.
